@@ -1,4 +1,4 @@
-`prose-wc` is intended primarily to be a command-line tool, but can also be used as a library, as demonstrated by [Honeycomb](https://github.com/OpenFurry/honeycomb) (added in [this PR](https://github.com/OpenFurry/honeycomb/pull/71):
+`prose-wc` is intended primarily to be a command-line tool, but can also be used as a library, as demonstrated by [Honeycomb](https://github.com/OpenFurry/honeycomb) (added in [this PR](https://github.com/OpenFurry/honeycomb/pull/71)):
 
 ```python
 import json
